@@ -4,6 +4,8 @@
 
 AllTrace is an all-in-one Windows trace viewer. One scan reads what Windows records about programs, files and devices (Prefetch, BAM, Amcache, ShimCache, UserAssist, SRUM, USN Journal, MFT, Jump Lists, ShellBags, browsers, event logs and more) and puts what deserves a closer look at the top.
 
+https://github.com/user-attachments/assets/39d6bdd7-646d-4700-903f-43460817b6ad
+
 It is made for forensics and for manual PC checks (screenshare) in FiveM and other games.
 
 made by [Nors](https://github.com/norsdev1)
