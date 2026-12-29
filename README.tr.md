@@ -4,6 +4,8 @@
 
 AllTrace, hepsi bir arada bir Windows iz görüntüleyicisidir. Tek taramayla Windows'un programlar, dosyalar ve cihazlar hakkında tuttuğu kayıtları okur (Prefetch, BAM, Amcache, ShimCache, UserAssist, SRUM, USN Journal, MFT, Jump Lists, ShellBags, tarayıcılar, olay günlükleri ve fazlası) ve yakından bakılması gerekenleri en üste koyar.
 
+https://github.com/user-attachments/assets/39d6bdd7-646d-4700-903f-43460817b6ad
+
 Adli inceleme ve FiveM ile diğer oyunlardaki manuel PC kontrolü (screenshare) için yapılmıştır.
 
 made by [Nors](https://github.com/norsdev1)
